@@ -1,0 +1,6 @@
+Django settings change required:
+
+In maharani/settings.py, add this line inside INSTALLED_APPS:
+    "restapp.apps.RestappConfig",
+
+APP_DIRS is already True in your project settings, so Django will then find the templates under restapp/templates/restapp/.
